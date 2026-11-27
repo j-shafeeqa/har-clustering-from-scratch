@@ -33,7 +33,7 @@ A full run takes **about 2 hours on a laptop CPU**. Most of that time goes to GM
 
 **Data.** UCI HAR has 10,299 windows of 2.56 s with 561 features each, from 30 subjects and six activities (walking, upstairs, downstairs, sitting, standing, lying). Train and test are pooled because clustering is unsupervised. The labels are used **only for evaluation**.
 
-**Two representations.** Every method is run on **raw-561** (all standardised features) and on **PCA-20** (the first 20 principal components, fitted once and shared by all methods). The two are reported separately, so that a gain from PCA is not credited to an algorithm.
+**Two representations.** Every method is run on **raw-561** (all 561 features as provided; they are already scaled to [-1, 1] by the dataset authors, so no further standardisation is applied) and on **PCA-20** (the first 20 principal components, fitted once and shared by all methods). The two are reported separately, so that a gain from PCA is not credited to an algorithm.
 
 **Algorithms (from scratch).**
 * **K-means** with k-means++ initialisation and 10 restarts, keeping the lowest WCSS.
@@ -69,7 +69,7 @@ p and w are chosen **without labels**, by stability (mean pairwise ARI over 5 se
 * **Unseen subjects.** SH3K fitted on the 21 training subjects scores **0.887** on the 9 held-out test subjects, the same as when fitted on all 30 (0.887). K-means scores 0.593 in the same setting.
 * **Significance.** GMM beats K-means on PCA-20 for the fixed seed (+0.026, 95% CI [0.017, 0.037]), but over 10 seeds the difference is **not significant** (exact Wilcoxon p = 0.82). SH3K against K-means: +0.292, CI [0.282, 0.304], p = 0.002.
 * **Density methods.** With a label-free ε, DBSCAN merges everything into one cluster on raw-561. On PCA-20 it mainly separates static from dynamic activities: 0.796 accuracy on the three-group task (dynamic, sitting/standing, lying), the best of all methods there. HDBSCAN gives the same split without a global ε (0.783).
-* **Measured complexity.** The log–log slope of time against n is 1.42 for K-means, 1.32 for DBSCAN and 1.13 for GMM.
+* **Measured complexity.** The log–log slope of time against n is 1.55 for K-means, 1.55 for DBSCAN and 1.21 for GMM. Each time is the median of 3 timed runs.
 
 All numbers come from `results/main_results.csv`, `improved_results.csv`, `per_subject_summary.csv`, `generalisation_unseen_subjects.csv`, `bootstrap_differences.csv`, `wilcoxon_tests.csv`, `three_groups.csv`, `hdbscan_results.csv` and `complexity_slopes.csv`.
 
