@@ -1,0 +1,8 @@
+Method,Features,Clusters,Noise %,Coverage %,Purity,Accuracy,Precision,Recall,F-measure,Pairwise F,NMI,ARI,Silhouette,Dunn,Time (s),Time std,Restarts,Time per restart (s)
+K-means,PCA-20,6,0.0,100.0,0.5991,0.5991,0.6096,0.5907,0.5827,0.5559,0.5882,0.4606,0.2071,0.0464,0.7244,0.0347,10.0,0.0724
+SH2K-K-means (p=10),raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.8696,0.8696,0.8806,0.8755,0.8755,0.7997,0.8185,0.7586,0.1261,0.0303,2.965,0.0439,,
+"SH3K-K-means, no smoothing (p=8)",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.8911,0.8911,0.8957,0.8955,0.8955,0.8248,0.8346,0.7893,0.121,0.0303,3.1334,0.0522,,
+"SH3K-K-means (p=8, w=0)",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.8911,0.8911,0.8957,0.8955,0.8955,0.8248,0.8346,0.7893,0.121,0.0303,3.1749,0.0519,,
+"SH3K-GMM (p=8, w=0)",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.63,0.6252,0.6123,0.6233,0.6103,0.5542,0.5966,0.4598,0.0858,0.0293,3.3672,0.0587,,
+"SH3K-DBSCAN (p=8, w=0)",raw-561 input (Silhouette/Dunn on PCA-20),2,2.32,97.68,0.3483,0.3483,0.1192,0.3297,0.1751,0.4947,0.5262,0.3265,0.5737,0.1559,3.9866,0.0571,,
+"Oracle: SH3K-K-means (p=15, w=2), label-tuned upper bound",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.9648,0.9648,0.9658,0.9656,0.9656,0.9318,0.9133,0.9179,0.0982,0.0322,3.4242,0.0175,,

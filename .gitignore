@@ -1,0 +1,16 @@
+# extracted copy of the dataset (re-created automatically from uci_har.zip on the first run)
+har_data/
+*.zip.done
+
+# macOS archive junk
+__MACOSX/
+.DS_Store
+
+# local helpers and private notes, not part of the submission
+watch_run.ps1
+REPORT_FIXES.md
+
+# Python / Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

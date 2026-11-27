@@ -1,0 +1,4 @@
+Test (paired over seeds),Mean A,Mean B,Mean diff,W+,n (non-zero),"p (exact, two-sided)",Significant at 0.05
+"GMM vs K-means, accuracy",0.5684,0.5838,-0.0154,25.0,10,0.8242,False
+"GMM vs K-means, NMI",0.5991,0.6164,-0.0173,17.0,10,0.3223,False
+"SH3K-K-means (p=8, w=0) vs K-means, accuracy",0.8816,0.5838,0.2978,55.0,10,0.002,True

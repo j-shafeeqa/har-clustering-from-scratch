@@ -1,0 +1,4 @@
+,Overall accuracy,Mean over subjects,Std over subjects,Worst subject,Best subject,Subjects better than K-means
+K-means (PCA-20),0.5991,0.5998,0.0772,0.3985,0.723,0.0
+"K-means, subject-centred PCA-20",0.7286,0.7296,0.0619,0.5528,0.8231,30.0
+"SH3K-K-means (p=8, w=0)",0.8911,0.8904,0.0456,0.776,0.9619,30.0
