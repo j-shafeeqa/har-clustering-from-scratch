@@ -14,6 +14,7 @@ Everything is in **one notebook**, [`HAR_Clustering_FINAL.ipynb`](HAR_Clustering
 | `uci_har.zip` | The UCI HAR dataset (original archive, included so the notebook runs offline) |
 | `results/` | Every table as CSV, the report tables as LaTeX (`table_size_*.tex`) and the data-size figure |
 | `requirements.txt` | Exact package versions the run was made with |
+| `simple_version/` | A beginner-friendly rewrite of the same notebook with plain-English explanations and simpler code. It gives the same results and runs in about 15 minutes; see its own [README](simple_version/README.md) |
 
 ## How to run it
 

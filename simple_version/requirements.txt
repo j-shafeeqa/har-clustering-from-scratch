@@ -1,0 +1,7 @@
+# The clustering code only needs numpy, pandas and matplotlib.
+numpy
+pandas
+matplotlib
+# to open and run the notebook
+ipykernel
+nbconvert

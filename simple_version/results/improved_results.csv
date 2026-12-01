@@ -1,0 +1,7 @@
+Method,Features,Clusters,Noise %,Coverage %,Purity,Accuracy,Precision,Recall,F-measure,Pairwise F,NMI,ARI,Silhouette,Dunn,Time (s),Time std,Restarts,Time per restart (s)
+K-means,PCA-20,6,0.0,100.0,0.5991,0.5991,0.6096,0.5907,0.5827,0.5559,0.5882,0.4606,0.2071,0.0464,0.2189,0.0003,10.0,0.0219
+2L-SCK (p=10),raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.8696,0.8696,0.8806,0.8755,0.8755,0.7997,0.8185,0.7586,0.1261,0.0303,0.5178,0.0047,,
+"3L-SCK (p=8, w=0)",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.8911,0.8911,0.8957,0.8955,0.8955,0.8248,0.8346,0.7893,0.121,0.0303,0.582,0.0046,,
+"3L-SCK, GMM base (p=8, w=0)",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.63,0.6252,0.6123,0.6233,0.6103,0.5542,0.5966,0.4598,0.0858,0.0293,0.6581,0.0003,,
+"3L-SCK, DBSCAN base (p=8, w=0)",raw-561 input (Silhouette/Dunn on PCA-20),2,2.32,97.68,0.3483,0.3483,0.1192,0.3297,0.1751,0.4947,0.5262,0.3265,0.5737,0.1559,1.6646,0.0049,,
+"Oracle: 3L-SCK (p=15, w=2), label-tuned upper bound",raw-561 input (Silhouette/Dunn on PCA-20),6,0.0,100.0,0.9648,0.9648,0.9658,0.9656,0.9656,0.9318,0.9133,0.9179,0.0982,0.0322,0.6972,0.0045,,

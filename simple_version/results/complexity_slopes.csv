@@ -1,0 +1,4 @@
+Algorithm,Slope vs n (measured),Slope vs n (theory),"Slope vs d, PCA components (measured)","Slope vs d, original features (measured)",Slope vs d (theory)
+K-means,1.5656,1 (O(n k d) per iteration),0.5536,0.8958,1
+DBSCAN,1.6321,"2 (O(n^2 d), no spatial index)",0.7553,0.7992,1
+GMM,0.8112,1 (O(n k d^2) per iteration),1.1259,0.8676,2-3 (O(n k d^2 + k d^3))
